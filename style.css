@@ -9,11 +9,11 @@
 .container {
   border-radius: 20px;
   margin-top: 23.5px;
-  margin-left: 60px;
-  margin-right: 159px;
+  margin-left: 0px;
+  margin-right: 80px;
   background-color: rgb(255, 253, 253);
   text-align: center;
-  width: 9%;
+  width: 14%;
   position: relative;
 }
 
